@@ -1,0 +1,9 @@
+/*
+Archivo de Configuracion de Babel, encargado de compilar y transpilar
+el codigo moderno a versiones standar y retrocompatibles asegurando compatibilidad en navegadores antiguos
+o en entornos de node.js
+*/
+
+{
+  "presets": ["@babel/preset-env"]
+}
